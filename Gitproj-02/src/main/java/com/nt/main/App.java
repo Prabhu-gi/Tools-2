@@ -6,10 +6,14 @@ package com.nt.main;
  */
 public class App 
 {
+	
+	public int multiplication(int x,int y)
+	{
+		return (x*y);
+	}
     public static void main( String[] args )
     {
-    	
-    	
-        System.out.println( "Hello world" );
+    	App a=new App();
+        System.out.println( "Multiplication of 2 numbers " +a.multiplication(2, 3));
     }
 }
