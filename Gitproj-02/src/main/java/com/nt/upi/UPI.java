@@ -10,6 +10,6 @@ public class UPI {
 	
 	public String paymentThroughUPI()
 	{
-		return "Payment Done by Paytm";
+		return "Payment Done by Phonepe";
 	}
 }
