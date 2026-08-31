@@ -7,4 +7,9 @@ public class UPI {
 		return "Payment Done through UPI";
 	}
 
+	
+	public String paymentThroughUPI()
+	{
+		return "Payment Done by Paytm";
+	}
 }
